@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Lumina Library Pro</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="min-h-screen bg-slate-50 flex items-center justify-center p-4 md:p-6">
+        <div class="max-w-md w-full bg-white rounded-[2rem] shadow-2xl overflow-hidden border border-gray-100">
+            <div class="bg-blue-700 p-8 md:p-10 text-center text-white">
+                <h1 class="text-3xl md:text-4xl font-black mb-2 tracking-tighter">LUMINA</h1>
+                <p class="text-blue-100 text-xs md:text-sm font-medium">Start your academic journey today</p>
+            </div>
+            <form id="signupForm" class="p-8 md:p-10 space-y-5 md:space-y-6">
+                <div id="errorAlert" class="hidden p-4 bg-red-50 text-red-700 text-sm font-bold rounded-2xl border border-red-200 text-center"></div>
+                
+                <div>
+                    <label class="block text-[10px] md:text-xs font-black text-gray-400 uppercase mb-2 tracking-widest">Username</label>
+                    <input 
+                        type="text" 
+                        id="username"
+                        class="w-full px-5 py-3.5 md:py-4 border-2 border-gray-100 rounded-2xl focus:ring-4 focus:ring-blue-50 focus:border-blue-600 outline-none transition-all text-gray-900 font-bold placeholder-gray-300 bg-gray-50/50" 
+                        placeholder="Pick a unique ID"
+                    />
+                </div>
+
+                <div>
+                    <label class="block text-[10px] md:text-xs font-black text-gray-400 uppercase mb-2 tracking-widest">Password</label>
+                    <input 
+                        type="password" 
+                        id="password"
+                        class="w-full px-5 py-3.5 md:py-4 border-2 border-gray-100 rounded-2xl focus:ring-4 focus:ring-blue-50 focus:border-blue-600 outline-none transition-all text-gray-900 font-bold placeholder-gray-300 bg-gray-50/50" 
+                        placeholder="Secure password"
+                    />
+                </div>
+
+                <div>
+                    <label class="block text-[10px] md:text-xs font-black text-gray-400 uppercase mb-2 tracking-widest">Your Role</label>
+                    <select 
+                        id="role"
+                        class="w-full px-5 py-3.5 md:py-4 border-2 border-gray-100 rounded-2xl focus:ring-4 focus:ring-blue-50 focus:border-blue-600 outline-none transition-all text-gray-900 bg-gray-50/50 font-bold appearance-none"
+                    >
+                        <option value="User">Member</option>
+                        <option value="Admin">Administrator</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="w-full bg-blue-700 hover:bg-blue-800 text-white font-black py-4 rounded-2xl transition-all shadow-xl shadow-blue-100 active:scale-[0.98] text-sm md:text-base uppercase tracking-widest">
+                    Create Account
+                </button>
+
+                <div class="pt-6 text-center border-t border-gray-50">
+                    <p class="text-gray-500 text-sm font-medium">
+                        Member already? <a href="login.html" class="text-blue-700 font-black hover:underline underline-offset-4 ml-1">Log in here</a>
+                    </p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/types.js"></script>
+    <script src="js/constants.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/signup.js"></script>
+</body>
+</html>
